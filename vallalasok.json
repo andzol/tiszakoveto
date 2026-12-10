@@ -43,7 +43,7 @@
     "id": 4,
     "category": "korrupcio_elleni_harc_es_jogallam",
     "todo": "Húsz évre visszamenőleg vagyonosodási vizsgálat bevezetése az országgyűlési képviselők, politikai vezetők és családtagjaik körében",
-    "note": "2026. évi XVIII. törvény (Magyar Közlöny 2026/80., EU-forráshozzáférési feltételrendszer) — szigorítja a vagyonnyilatkozat-tételi és -ellenőrzési szabályokat (kiterjesztve az állami támogatásban részesülő pártok vezető tisztségviselőire is), és az Integritás Hatóságnak kizárólagos hatáskört ad egyes tisztviselők vagyonnyilatkozatainak ellenőrzésére, valódi adathozzáféréssel. Még nem a 20 évre visszamenő vagyonosodási vizsgálat maga. 1285/2026. (IX. 3.) Korm. határozat (MK 2026/124.) — a Kormány megtárgyalta az Integritás Hatóság 2025. évre vonatkozó éves elemző integritásjelentésének ajánlásait és elfogadta a kormányzati álláspontot: az 1-5. sz. ajánlásokra (jogszabályi koherencia, közbeszerzési eljárások elkészítése, becsült érték, benchmark, adatgyűjtés) \"részben egyetért\"; a 6.1. sz. ajánlással (értékhatár alatti közbeszerzések adatközlési kötelezettsége) \"nem ért egyet\". Az érintett minisztereket felkérte az IH felé való képviseletre és az intézkedések végrehajtására (határidő: 2027-05-31).",
+    "note": "2026. évi XVIII. törvény (Magyar Közlöny 2026/80., EU-forráshozzáférési feltételrendszer) — szigorítja a vagyonnyilatkozat-tételi és -ellenőrzési szabályokat (kiterjesztve az állami támogatásban részesülő pártok vezető tisztségviselőire is), és az Integritás Hatóságnak kizárólagos hatáskört ad egyes tisztviselők vagyonnyilatkozatainak ellenőrzésére, valódi adathozzáféréssel. Még nem a 20 évre visszamenő vagyonosodási vizsgálat maga. 1285/2026. (IX. 3.) Korm. határozat (MK 2026/124.) — a Kormány megtárgyalta az Integritás Hatóság 2025. évre vonatkozó éves elemző integritásjelentésének ajánlásait és elfogadta a kormányzati álláspontot: az 1-5. sz. ajánlásokra (jogszabályi koherencia, közbeszerzési eljárások elkészítése, becsült érték, benchmark, adatgyűjtés) \"részben egyetért\"; a 6.1. sz. ajánlással (értékhatár alatti közbeszerzések adatközlési kötelezettsége) \"nem ért egyet\". Az érintett minisztereket felkérte az IH felé való képviseletre és az intézkedések végrehajtására (határidő: 2027-05-31). 2026. évi LXXIV. törvény (MK 2026/180., hatályos 2026. november 26-tól) — a NAV egyedi kockázatelemzési eljárást folytat az országgyűlési és európai parlamenti képviselők, a miniszterelnök, a miniszterek, az államtitkárok, a közigazgatási államtitkárok és a kormánybiztosok, valamint hozzátartozóik vagyongyarapodásáról (a megbízatás második évének végén, a megbízatás megszűnésekor, majd négy év múlva újra); a nem nyilvános vagyonnyilatkozatokat is megismerheti, bűncselekmény gyanújánál feljelentést tesz (pl. az NVVVH-nál); a statisztikát havonta közzéteszi. A hatálybalépés előtti öt évben megszűnt megbízatásúakat 30 napon belül vizsgálni kell. A húsz évre visszamenő vizsgálat nem valósult meg.",
     "isdone": false,
     "donedate": null,
     "deadline": "2030-03-30",
@@ -261,7 +261,7 @@
     "tags": [
       "EU"
     ],
-    "note": "2026. évi LXI. törvény (MK 2026/156.) — a módosított 2026. évi költségvetés GDP-arányos hiánycélja 7,5% (az eredetileg elfogadott 3,7% helyett; kormányváltás nélkül 8,3% lett volna). A 3% alatti hiány 2026-ban nem teljesül."
+    "note": "2026. évi LXI. törvény (MK 2026/156.) — a módosított 2026. évi költségvetés GDP-arányos hiánycélja 7,5% (az eredetileg elfogadott 3,7% helyett; kormányváltás nélkül 8,3% lett volna). A 3% alatti hiány 2026-ban nem teljesül. 1410/2026. (XII. 9.) Korm. határozat (MK 2026/190.) — a Kormány jóváhagyta és benyújtja az Európai Bizottságnak Magyarország felülvizsgált középtávú költségvetési-strukturális tervét (2027–2030)."
   },
   {
     "id": 14,
@@ -273,7 +273,8 @@
     "tags": [
       "adó",
       "vállalkozás"
-    ]
+    ],
+    "note": "2026. évi LXXXIII. törvény (MK 2026/183.) — megszűnik a vállalkozásokat terhelő kötelező kamarai hozzájárulás. 2026. évi LXXX. törvény (MK 2026/183.) — adóadminisztrációt csökkentő, digitalizációs adózási módosítások. Az adminisztráció megfelezésének mérőszáma (évi max. 150 óra) nem szerepel."
   },
   {
     "id": 15,
@@ -295,7 +296,8 @@
     "deadline": "2030-03-30",
     "tags": [
       "vállalkozás"
-    ]
+    ],
+    "note": "2026. évi LXXXIV. törvény (MK 2026/183.) — a Magyar Agrár-, Élelmiszergazdasági és Vidékfejlesztési Kamara szervezeti átalakítása a „politikai befolyástól mentes, szakmai alapú\" működés érdekében."
   },
   {
     "id": 16,
@@ -307,7 +309,8 @@
     "tags": [
       "adó",
       "béremelés"
-    ]
+    ],
+    "note": "2026. évi LXXVII. törvény (MK 2026/183., kihirdetve 2026. november 30-án) — 2027. január 1-jétől adójóváírás: a bér 6%-a, legfeljebb a minimálbér 6%-a csökkenti a személyi jövedelemadót, így minimálbéren a 15%-os szja ténylegesen 9%-ra csökken; a minimálbér feletti bér 6%-ával fokozatosan csökken, és a minimálbér kétszeresénél megszűnik. A vállalás 2027. január 1-jén, a hatálybalépéskor tekinthető teljesítettnek."
   },
   {
     "id": 17,
@@ -319,7 +322,8 @@
     "tags": [
       "adó",
       "béremelés"
-    ]
+    ],
+    "note": "2026. évi LXXVII. törvény (MK 2026/183., kihirdetve 2026. november 30-án) — 2027. január 1-jétől adójóváírás: a bér 6%-a (legfeljebb a minimálbér 6%-a) csökkenti az szja-t; a minimálbér feletti bér 6%-ával fokozatosan csökken, és a minimálbér kétszeresénél szűnik meg, így a mediánbér alatt keresők mind részesülnek belőle. A vállalás 2027. január 1-jén, a hatálybalépéskor tekinthető teljesítettnek."
   },
   {
     "id": 18,
@@ -330,7 +334,8 @@
     "deadline": "2030-03-30",
     "tags": [
       "adó"
-    ]
+    ],
+    "note": "2026. évi LXXV. törvény a vagyonadóról (MK 2026/183., kihirdetve 2026. november 30-án) — az 1 milliárd forintot meghaladó nettó vagyonrész után 1%, a 99 milliárd forint feletti rész után 1,5% vagyonadó; kiterjed a belföldi magánszemélyekre és a vagyonkezelési adóalanyokra (bizalmi vagyonkezelés, magánalapítvány) is; az első tárgyév 2026, a vagyont a tárgyév utolsó napjára kell értékelni. A törvény 2026. december 31-én lép hatályba — ekkor tekinthető a vállalás teljesítettnek."
   },
   {
     "id": 19,
@@ -355,7 +360,8 @@
     "tags": [
       "adó",
       "vállalkozás"
-    ]
+    ],
+    "note": "2026. évi LXXVI. törvény a kisadózó egyéni vállalkozók tételes adójáról (MK 2026/183., kihirdetve 2026. november 30-án) — új KATA egyéni vállalkozóknak: havi 100 ezer Ft (főfoglalkozású) vagy 50 ezer Ft (mellékfoglalkozású) tételes adó 2027-ben, 2028-tól a minimálbérhez kötve; a 2022-es szigorítással ellentétben kifizetőtől (cégtől) származó bevétel mellett is választható, ilyenkor a bevétel 15%-a és a tételes adó különbözetét kiegészítő adóként kell fizetni. Választható 2026. december 1-jétől, az adózási mód 2027. január 1-jén indul — ekkor tekinthető a vállalás teljesítettnek."
   },
   {
     "id": 21,
@@ -570,7 +576,8 @@
       "szociális",
       "gyermek",
       "béremelés"
-    ]
+    ],
+    "note": "2026. évi LXXVII. törvény (MK 2026/183., kihirdetve 2026. november 30-án) — a családi pótlék összege megduplázódik (pl. egygyermekes családnál 12 200 Ft helyett 24 400 Ft, háromgyermekes családnál gyermekenként 16 000 Ft helyett 32 000 Ft); az új összeget már a 2026. decemberi, 2027 januárjában folyósított pótlékra alkalmazni kell. Az anyasági támogatás, a GYES és a GYET duplázása ebben a csomagban nem szerepel, így a vállalás csak részben teljesül."
   },
   {
     "id": 36,
@@ -652,7 +659,8 @@
     "deadline": "2030-03-30",
     "tags": [
       "nyugdíj"
-    ]
+    ],
+    "note": "2026. évi LXXVIII. törvény és 614/2026. (XI. 30.) Korm. rendelet (MK 2026/183., kihirdetve 2026. november 30-án) — 2027. január 1-jétől az öregségi teljes nyugdíj legkisebb összege havi 120 000 Ft; a már folyósított, 108 000 Ft-ot meg nem haladó saját jogú nyugellátásokat 120 000 Ft-ra emelik (a 146 000 Ft alatti ellátások sávosan emelkednek); a nyugdíjkorhatárt betöltött személyek rokkantsági ellátása nem lehet alacsonyabb az öregségi nyugdíj legkisebb összegénél, a megváltozott munkaképességűek ellátásainak alapösszege 162 000 Ft. A vállalás 2027. január 1-jén, a hatálybalépéskor tekinthető teljesítettnek."
   },
   {
     "id": 43,
@@ -663,7 +671,8 @@
     "deadline": "2030-03-30",
     "tags": [
       "nyugdíj"
-    ]
+    ],
+    "note": "2026. évi LXXVIII. törvény (MK 2026/183., kihirdetve 2026. november 30-án) — 2027. január 1-jétől az időskorúak járadéka 75 000 Ft (egyedül élő 75 év alatti), 88 000 Ft, illetve 118 000 Ft (a 32/B. § szerinti jogosulti csoportok szerint), a korábban az öregségi nyugdíj 28 500 Ft-os legkisebb összegéhez kötött összegek többszöröse. A vállalás 2027. január 1-jén, a hatálybalépéskor tekinthető teljesítettnek."
   },
   {
     "id": 44,
@@ -895,7 +904,7 @@
       "energia",
       "szociális"
     ],
-    "note": "1221/2026. (VII. 10.) Korm. határozat (Magyar Közlöny 2026/88.) — a rezsivédelmi alap keretéből 25,9 milliárd forintot csoportosít át a Lakossági Rezsivédelmi Alapból a távhőszolgáltatók kompenzációjára, hogy 2026 júliustól októberig a távhőkassza pozitív egyenlegét fenntartsa; az intézkedés célja a rezsicsökkentett távhőárak fenntarthatóságának biztosítása. 1370/2026. (XI. 6.) Korm. határozat (MK 2026/167.) — 40,5 milliárd forint a Lakossági Rezsivédelmi Alapból a távhőszolgáltatók kompenzációjára, a távhőkassza pozitív egyenlegének fenntartására 2026 novemberétől 2027 januárjáig."
+    "note": "1221/2026. (VII. 10.) Korm. határozat (Magyar Közlöny 2026/88.) — a rezsivédelmi alap keretéből 25,9 milliárd forintot csoportosít át a Lakossági Rezsivédelmi Alapból a távhőszolgáltatók kompenzációjára, hogy 2026 júliustól októberig a távhőkassza pozitív egyenlegét fenntartsa; az intézkedés célja a rezsicsökkentett távhőárak fenntarthatóságának biztosítása. 1370/2026. (XI. 6.) Korm. határozat (MK 2026/167.) — 40,5 milliárd forint a Lakossági Rezsivédelmi Alapból a távhőszolgáltatók kompenzációjára, a távhőkassza pozitív egyenlegének fenntartására 2026 novemberétől 2027 januárjáig. 1401/2026. (XII. 2.) Korm. határozat (MK 2026/185.) — 280,7 milliárd Ft a Lakossági Rezsivédelmi Alapból a rezsivédelmi szolgáltatás 2026. negyedik negyedévi ellentételezésére, további 6,3 milliárd Ft a januári rezsistop ellentételezésére."
   },
   {
     "id": 61,
@@ -931,7 +940,7 @@
     "tags": [
       "állatjólét"
     ],
-    "note": "412/2026. (XI. 5.) Korm. rendelet (MK 2026/166.) — a 2027. január 1-jén létrejövő Országos Élőkörnyezet-felügyeleti Főhatóság országos illetékességgel állatvédelmi hatósági feladatokra is kijelölhető, és közreműködik az állatvédelmi és állatjóléti politikában. Önálló állatjóléti hatóság és országos ivartalanítási program még nincs."
+    "note": "412/2026. (XI. 5.) Korm. rendelet (MK 2026/166.) — a 2027. január 1-jén létrejövő Országos Élőkörnyezet-felügyeleti Főhatóság országos illetékességgel állatvédelmi hatósági feladatokra is kijelölhető, és közreműködik az állatvédelmi és állatjóléti politikában. Önálló állatjóléti hatóság és országos ivartalanítási program még nincs. 1391/2026. (XI. 26.) Korm. határozat (MK 2026/181.) — 2,1 milliárd forintos országos támogatási program az állatvédelmi civil ellátórendszer (menhelyek) korszerűsítésére; a pályázati feltételek 60 napon belül készülnek el. Önálló állatjóléti hatóság és országos ivartalanítási program még nincs."
   },
   {
     "id": 90,
