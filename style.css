@@ -571,12 +571,7 @@ a { color: inherit; text-decoration: none; }
   font-size: 1.9rem;
   color: var(--text-dark);
   line-height: 1.15;
-}
-.merleg-subtitle {
-  color: var(--text-mid);
-  font-size: 0.95rem;
-  margin: 0.4rem 0 1.75rem;
-  max-width: 560px;
+  margin-bottom: 1.25rem;
 }
 .merleg-grid {
   display: grid;
